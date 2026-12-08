@@ -1,0 +1,15 @@
+# ARTHA-LLM (BudgetForMe) - 100% Free & Open-Source Dependencies
+# Strictly NO PyTorch / sentence-transformers (keeps RAM < 512 MB on Render Free Tier)
+
+pymupdf>=1.24.0
+fastembed>=0.3.6
+chromadb>=0.5.5
+groq>=0.11.0
+google-genai>=0.3.0
+starlette>=0.37.0
+uvicorn>=0.30.0
+httpx>=0.27.0
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+pytest>=8.3.0
+
